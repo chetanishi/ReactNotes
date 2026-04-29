@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "name": "pavan",
+      "age": "24",
+      "email": "pavan@gamil.com",
+      "id": 2
+    },
+    {
+      "name": "kunal",
+      "age": "31",
+      "email": "kunal@gamil.com",
+      "id": 3
+    },
+    {
+      "name": "ronak",
+      "age": "21",
+      "email": "ronak@gamil.com",
+      "id": "4"
+    },
+    {
+      "name": "shivam",
+      "age": "21",
+      "email": "shivam@gamil.com",
+      "id": 5
+    },
+    {
+      "id": 6
+    }
+  ]
+}
